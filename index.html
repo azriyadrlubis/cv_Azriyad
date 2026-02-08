@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV Azriyad Ramadhansyah Lubis</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Azriyad Ramadhansyah Lubis</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <nav id="ham-nav">
+        <div class="logo">Azriyad Ramadhansyah Lubis</div>
+        <div class="ham-menu">
+            <div class="ham-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#education" onclick="toggleMenu()">Education</a></li>
+                <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="photo-wrapper">
+                <img src="image/Profil.jpeg" alt="Foto Profil Azriyad Ramadhansyah Lubis" />
+            </div>
+            <h1>Azriyad Ramadhansyah Lubis</h1>
+            <p class="deskripsi">Saya adalah Mahasiswa Teknologi Informasi yang memiliki minat besar dalam bidang perangkat lunak, pengelolaan database, dan pengembangan web. Mampu bekerja dengan tim maupun mandiri dengan kemampuan komunikasi yang baik. Sudah mulai menjelajahi dunia teknologi sejak berusia 12 tahun. Terampil dalam penggunaan teknologi terbaru serta berkomitmen untuk mengembangkan solusi yang efektif dan efisien dalam dunia IT.</p>
+        </div>
+    </section>
+
+<section id="education" class="section alternate">
+    <div class="container">
+        <h2>Education</h2>
+
+        <div class="education-list">
+            <div class="education-item">
+                <h3>MAN 1 Medan</h3>
+                <span class="education-year">2022 - 2025</span>
+                <p>
+                    Jurusan MIPA. Aktif dalam kegiatan ekstrakurikuler dan memiliki
+                    minat tinggi pada teknologi serta komputer.
+                </p>
+            </div>
+
+            <div class="education-item">
+                <h3>S1 Teknologi Informasi - Universitas Sumatera Utara</h3>
+                <span class="education-year">2025 - Sekarang</span>
+                <p>
+                    Fokus pada pengembangan perangkat lunak,
+                    basis data, dan pengembangan web.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skill-item">
+                <span>HTML</span>
+                <div class="skill-bar">
+                    <div class="skill-level" style="--level:75%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span>CSS</span>
+                <div class="skill-bar">
+                    <div class="skill-level" style="--level:80%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span>JavaScript</span>
+                <div class="skill-bar">
+                    <div class="skill-level" style="--level:70%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span>C++</span>
+                <div class="skill-bar">
+                    <div class="skill-level" style="--level:90%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="projects" class="section alternate">
+    <div class="container">
+        <h2>Projects</h2>
+        <p>Daftar proyek yang pernah dikerjakan</p>
+
+            <div class="project-card">
+                <a href="https://github.com/vimo-ae/bayu_wangy.git"> 
+                    <img src="image/Proyek.jpeg" alt="Project Website Portfolio">
+                </a>
+                <h3>Website Penjualan parfum</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out to me on any of the platforms below!</p>
+        <div class="social-icons">
+            <a href="https://wa.me/6282175125718" target="_blank" aria-label="WhatsApp">
+                <img src="image/WhatsApp.webp" alt="WhatsApp" />
+            </a>
+            <a href="https://github.com/azriyadrlubis" target="_blank" aria-label="GitHub">
+                <img src="image/GitHub.svg" alt="GitHub" />
+            </a>
+            <a href="https://www.linkedin.com/in/azriyad-ramadhansyah-lubis-8a4351341/" target="_blank" aria-label="LinkedIn">
+                <img src="image/linkedin.png" alt="LinkedIn" />
+            </a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
